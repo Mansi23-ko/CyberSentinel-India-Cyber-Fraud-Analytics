@@ -1,0 +1,37 @@
+state_ut,reported_cases,reported_amount_lakh,complaints_put_on_hold,lien_amount_lakh,anomaly_flag,pattern_status
+Andaman & Nicobar,526,311.97,161,26.46,1,No Unusual Pattern Flagged
+Andhra Pradesh,33507,37419.77,9580,4664.14,-1,Unusual Pattern - Review
+Arunachal Pradesh,470,765.79,127,34.39,1,No Unusual Pattern Flagged
+Assam,7621,3441.8,2163,451.61,1,No Unusual Pattern Flagged
+Bihar,42029,24327.79,11533,2779.41,1,No Unusual Pattern Flagged
+Chandigarh,3601,2258.61,1058,296.67,1,No Unusual Pattern Flagged
+Chhattisgarh,18147,8777.15,5056,898.41,1,No Unusual Pattern Flagged
+Dadra & Nagar Haveli and Daman & Diu,412,326.21,105,40.88,1,No Unusual Pattern Flagged
+Delhi,58748,39157.86,13674,3425.03,-1,Unusual Pattern - Review
+Goa,1788,2318.25,450,153.22,1,No Unusual Pattern Flagged
+Gujarat,121701,65053.35,49220,15690.9,-1,Unusual Pattern - Review
+Haryana,76736,41924.75,21178,4653.4,-1,Unusual Pattern - Review
+Himachal Pradesh,5268,4115.25,1502,370.78,1,No Unusual Pattern Flagged
+Jammu & Kashmir,1046,786.56,253,62.55,1,No Unusual Pattern Flagged
+Jharkhand,10040,6788.98,2822,556.38,1,No Unusual Pattern Flagged
+Karnataka,64301,66210.02,18989,7315.52,-1,Unusual Pattern - Review
+Kerala,23757,20179.86,8559,3647.83,-1,Unusual Pattern - Review
+Ladakh,162,190.29,41,10.03,1,No Unusual Pattern Flagged
+Lakshadweep,29,19.58,6,0.51,1,No Unusual Pattern Flagged
+Madhya Pradesh,37435,19625.03,9336,1462.33,1,No Unusual Pattern Flagged
+Maharashtra,125153,99069.22,32050,10308.47,-1,Unusual Pattern - Review
+Manipur,339,333.03,108,66.94,1,No Unusual Pattern Flagged
+Meghalaya,654,424.2,252,46.71,1,No Unusual Pattern Flagged
+Mizoram,239,484.12,75,35.44,1,No Unusual Pattern Flagged
+Nagaland,224,148.94,73,18.09,1,No Unusual Pattern Flagged
+Odisha,16869,7967.11,5187,1049.34,1,No Unusual Pattern Flagged
+Puducherry,1953,2020.34,568,143.38,1,No Unusual Pattern Flagged
+Punjab,19252,12178.42,4923,1332.66,1,No Unusual Pattern Flagged
+Rajasthan,77769,35392.09,20899,3934.82,-1,Unusual Pattern - Review
+Sikkim,292,197.92,65,18.01,1,No Unusual Pattern Flagged
+Tamil Nadu,59549,66123.21,17941,6980.72,-1,Unusual Pattern - Review
+Telangana,71426,75905.62,26148,13137.94,-1,Unusual Pattern - Review
+Tripura,1913,900.35,488,84.82,1,No Unusual Pattern Flagged
+Uttar Pradesh,197547,72107.46,44089,5906.86,-1,Unusual Pattern - Review
+Uttarakhand,17958,6879.67,4813,708.94,1,No Unusual Pattern Flagged
+West Bengal,29804,24733.33,6307,1845.97,1,No Unusual Pattern Flagged
